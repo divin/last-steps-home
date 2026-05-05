@@ -1,0 +1,11 @@
+[package]
+name = "game_decay"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+bevy.workspace = true
+
+[lib]
+name = "game_decay"
+path = "src/lib.rs"

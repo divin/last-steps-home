@@ -1,0 +1,19 @@
+[package]
+name = "orchestration"
+version.workspace = true
+edition.workspace = true
+readme.workspace = true
+
+[dependencies]
+bevy.workspace = true
+avian2d.workspace = true
+bevy_ecs_ldtk.workspace = true
+bevy_ecs_tilemap.workspace = true
+engine = { path = "../engine" }
+bootstrap = { path = "../bootstrap" }
+game_decay = { path = "../features/decay" }
+game_static_runner = { path = "../features/static_runner" }
+
+[lib]
+name = "orchestration"
+path = "src/lib.rs"

@@ -1,0 +1,16 @@
+[package]
+name = "last_steps_home"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "last_steps_home"
+path = "src/main.rs"
+
+[dependencies]
+bevy.workspace = true
+orchestration = { path = "../orchestration" }
+
+# WASM getrandom fix (CRITICAL)
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+getrandom = { version = "0.2", features = ["js"] }

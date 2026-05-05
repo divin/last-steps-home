@@ -1,0 +1,11 @@
+target/
+*.logicx
+*.flac
+*.ogg
+*.aseprite
+*.mp3
+*.zip
+itchio*
+itch-io*
+web-build/
+.DS_Store

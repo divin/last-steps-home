@@ -1,0 +1,12 @@
+[package]
+name = "game_player"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+bevy.workspace = true
+avian2d.workspace = true
+
+[lib]
+name = "game_player"
+path = "src/lib.rs"

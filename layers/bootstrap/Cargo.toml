@@ -1,0 +1,12 @@
+[package]
+name = "bootstrap"
+version.workspace = true
+edition.workspace = true
+readme.workspace = true
+
+[dependencies]
+bevy.workspace = true
+
+[lib]
+name = "bootstrap"
+path = "src/lib.rs"
